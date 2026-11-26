@@ -22,7 +22,7 @@ Modelo que ordena los pedidos de un marketplace por riesgo de llegar tarde. El n
 
 **[Riesgo crediticio con MLOps](https://github.com/cristianatrio/pi-m5-riesgo-crediticio-CristianAtrio)**
 Modelo de predicción de mora con pipeline de scikit-learn, umbral por costo de negocio y monitoreo de data drift, servido como API con FastAPI y Docker. ROC-AUC 0,72 en una ventana out-of-time; 76 pruebas con 99 % de cobertura y CI en GitHub Actions.
-`Python` `scikit-learn` `FastAPI` `Docker` `GitHub Actions`
+`Python` `scikit-learn` `FastAPI` `Docker` `GitHub Actions` · [App en vivo](https://riesgo-crediticio-cristianatrio.streamlit.app/)
 
 **[TechCore · Análisis de ventas](https://github.com/cristianatrio/techcore-sales-analytics)**
 Ciclo completo de BI sobre 30.000 facturas de un retail tecnológico: limpieza en Python, modelo en estrella y dashboard de Power BI con seguridad a nivel de fila, drillthrough y tooltips.
